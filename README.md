@@ -2,6 +2,9 @@
 
 An AWS PartyRock caregiver burnout check-in app designed to help caregivers spot early physical and emotional strain, prepare for short doctor visits, ask family for relief, and take a calm mental reset.
 
+## Dashboard Preview
+![DilSeCare Dashboard](dilsecare_1.png)
+
 ## Live App & Demo Access
 - **PartyRock App:** `https://partyrock.aws/u/Agamani/8Y2RbQZGgJaZ/DilSeCare`
 
@@ -21,5 +24,10 @@ An AWS PartyRock caregiver burnout check-in app designed to help caregivers spot
 - **Text a Family Member:** Drafts a natural, low-guilt message requesting short-term coverage or rest.
 - **Your Calm Break Visual:** Generates a soft, calming illustration tied to the caregiver's current state.
 
+## Sample Test Scenarios
+1. **Low Risk:** `Elder Care`, `7` hrs sleep, `3/10` stress, steady routine, feeling calm/rested.
+2. **Check with a Doctor Soon:** `Elder Care`, `4` hrs sleep, `7/10` stress, 11-hour care load, back pain and skipped meals.
+3. **Get Support Now:** `Elder Care`, `2` hrs sleep, `10/10` stress, continuous night monitoring with zero relief and severe exhaustion.
 
-
+## Disclaimer
+DilSeCare is a support and reflection prototype—not a medical device or a substitute for professional medical, mental health, or emergency care.
