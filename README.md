@@ -4,6 +4,8 @@ An AWS PartyRock caregiver burnout check-in app designed to help caregivers spot
 
 ## Dashboard Preview
 ![DilSeCare Dashboard](dilsecare_1.png)
+![DilSeCare Dashboard](dilsecare_2.png)
+![DilSeCare Dashboard](dilsecare_3.png)
 
 ## Live App & Demo Access
 - **PartyRock App:** `https://partyrock.aws/u/Agamani/8Y2RbQZGgJaZ/DilSeCare`
