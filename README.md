@@ -4,7 +4,7 @@ An AWS PartyRock caregiver burnout check-in app designed to help caregivers spot
 
 ## Live App & Demo Access
 - **PartyRock App:** `https://partyrock.aws/u/Agamani/8Y2RbQZGgJaZ/DilSeCare`
-- **Snapshot Link (pre-populated run):** `YOUR_SNAPSHOT_LINK` *(recommended if reviewers want to inspect outputs without signing in first)*
+- **Snapshot Link (pre-populated run):** `dilsecare_1.jpg`
 - **Demo Media:** Add screenshots or a 60-second screen recording under `assets/` (for example, `assets/low-risk.png` and `assets/high-urgency.png`).
 
 > **Note on PartyRock Access:** Public links load the app layout, while generating new AI outputs on PartyRock requires signing in to an authenticated account. Include a snapshot link and screenshots in hackathon submissions for instant review.
