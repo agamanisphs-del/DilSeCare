@@ -23,5 +23,4 @@ An AWS PartyRock caregiver burnout check-in app designed to help caregivers spot
 - **Your Calm Break Visual:** Generates a soft, calming illustration tied to the caregiver's current state.
 
 
-png
-    └── high-urgency.png
+
